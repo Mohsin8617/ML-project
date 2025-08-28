@@ -1,0 +1,78 @@
+{
+  "_auth-layout-CboAI9vM.js": {
+    "file": "assets/auth-layout-CboAI9vM.js",
+    "name": "auth-layout",
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "_label-Yr5h4nvV.js": {
+    "file": "assets/label-Yr5h4nvV.js",
+    "name": "label",
+    "imports": [
+      "resources/js/app.tsx"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BkIxxnA0.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.tsx": {
+    "file": "assets/app-CBh7APnp.js",
+    "name": "app",
+    "src": "resources/js/app.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/pages/FirePrediction.tsx",
+      "resources/js/pages/FirePredictionOutput.tsx",
+      "resources/js/pages/ImageFirePrediction.tsx",
+      "resources/js/pages/home.tsx"
+    ],
+    "css": [
+      "assets/app-BkIxxnA0.css"
+    ]
+  },
+  "resources/js/pages/FirePrediction.tsx": {
+    "file": "assets/FirePrediction-C05TkBk-.js",
+    "name": "FirePrediction",
+    "src": "resources/js/pages/FirePrediction.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_label-Yr5h4nvV.js",
+      "_auth-layout-CboAI9vM.js"
+    ]
+  },
+  "resources/js/pages/FirePredictionOutput.tsx": {
+    "file": "assets/FirePredictionOutput-DU7wc7gC.js",
+    "name": "FirePredictionOutput",
+    "src": "resources/js/pages/FirePredictionOutput.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_auth-layout-CboAI9vM.js"
+    ]
+  },
+  "resources/js/pages/ImageFirePrediction.tsx": {
+    "file": "assets/ImageFirePrediction-CXhTEEmW.js",
+    "name": "ImageFirePrediction",
+    "src": "resources/js/pages/ImageFirePrediction.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_label-Yr5h4nvV.js",
+      "_auth-layout-CboAI9vM.js"
+    ]
+  },
+  "resources/js/pages/home.tsx": {
+    "file": "assets/home-CtC9mRC8.js",
+    "name": "home",
+    "src": "resources/js/pages/home.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_auth-layout-CboAI9vM.js"
+    ]
+  }
+}
